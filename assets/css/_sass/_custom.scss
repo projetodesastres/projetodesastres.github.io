@@ -1,0 +1,201 @@
+body {
+  background: url("/assets/img/sr.png") no-repeat center center fixed !important;
+  background-size: cover !important;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  pointer-events: none;
+}
+
+.page, .page-content, .container, main {
+  background: transparent !important;
+}
+.container {
+  max-width: 95% !important;
+  width: 95% !important;
+}
+
+.page-content,
+.post,
+.page,
+main {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+body {
+  border: 8px solid red !important;
+}
+.produto-card {
+  background: rgba(255, 255, 255, 0.45);
+  border-radius: 18px;
+  padding: 24px;
+  margin: 28px 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.produto-botao {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #111;
+  color: #fff !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+/* =========================
+   NEWS PREVIEW
+   ========================= */
+
+.news-preview {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 35px;
+  align-items: flex-start;
+}
+
+.news-image img {
+  width: 220px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.news-content {
+  flex: 1;
+}
+
+.news-date {
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.news-title-custom {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.news-title-custom a {
+  text-decoration: none;
+}
+
+.news-excerpt {
+  margin: 0;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+/* =========================
+   CARROSSEL METODOLOGIA
+   ========================= */
+
+.metodologia-slider {
+  width: 100%;
+  max-width: 700px;
+  padding: 0;
+  margin: 35px auto 50px auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.25);
+  background: rgba(255,255,255,0.45);
+}
+
+.metodologia-slider input {
+  display: none;
+}
+
+.metodologia-slides {
+  display: flex;
+  width: 1300%;
+  transition: transform 0.6s ease;
+  align-items: center;
+}
+
+.metodologia-slide {
+  width: calc(100% / 13);
+  flex-shrink: 0;
+  text-align: center;
+  background: transparent;
+}
+
+.metodologia-slide img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.metodologia-seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.45);
+  color: white;
+  border: none;
+  font-size: 1.4rem;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 5;
+  transition: 0.3s;
+}
+
+.metodologia-seta:hover {
+  background: rgba(0,0,0,0.75);
+}
+
+.metodologia-prev {
+  left: 8px;
+}
+
+.metodologia-next {
+  right: 8px;
+}
+
+.metodologia-nav {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 85%;
+  z-index: 6;
+}
+
+.metodologia-nav label {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.75);
+  border: 2px solid #111;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.metodologia-nav label:hover {
+  background: #10fa55;
+}
+
+#campo1:checked ~ .metodologia-slides { transform: translateX(0); }
+#campo2:checked ~ .metodologia-slides { transform: translateX(-7.6923%); }
+#campo3:checked ~ .metodologia-slides { transform: translateX(-15.3846%); }
+#campo4:checked ~ .metodologia-slides { transform: translateX(-23.0769%); }
+#campo5:checked ~ .metodologia-slides { transform: translateX(-30.7692%); }
+#campo6:checked ~ .metodologia-slides { transform: translateX(-38.4615%); }
+#campo7:checked ~ .metodologia-slides { transform: translateX(-46.1538%); }
+#campo8:checked ~ .metodologia-slides { transform: translateX(-53.8461%); }
+#campo9:checked ~ .metodologia-slides { transform: translateX(-61.5384%); }
+#campo10:checked ~ .metodologia-slides { transform: translateX(-69.2307%); }
+#campo11:checked ~ .metodologia-slides { transform: translateX(-76.9230%); }
+#campo12:checked ~ .metodologia-slides { transform: translateX(-84.6153%); }
+#campo13:checked ~ .metodologia-slides { transform: translateX(-92.3076%); }

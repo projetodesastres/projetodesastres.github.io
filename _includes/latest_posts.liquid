@@ -1,0 +1,53 @@
+<div class="news">
+  {% if page.latest_posts != blank %}
+    {% assign latest_posts_size = site.posts | size %}
+    {% assign latest_posts = site.posts %}
+
+    {% if page.latest_posts.limit %}
+      {% assign latest_posts_limit = page.latest_posts.limit %}
+    {% else %}
+      {% assign latest_posts_limit = latest_posts_size %}
+    {% endif %}
+
+    {% for item in latest_posts limit: latest_posts_limit %}
+
+      <div class="news-preview">
+
+        {% if item.img %}
+          <div class="news-image">
+            <a href="{{ item.url | relative_url }}">
+              <img src="{{ item.img | relative_url }}" alt="{{ item.title }}">
+            </a>
+          </div>
+        {% endif %}
+
+        <div class="news-content">
+
+          <div class="news-date">
+            {{ item.date | date: '%b %d, %Y' }}
+          </div>
+
+          <h3 class="news-title-custom">
+            <a class="news-title" href="{{ item.url | relative_url }}">
+              {{ item.title }}
+            </a>
+          </h3>
+
+          <p class="news-excerpt">
+            {% if item.description %}
+              {{ item.description | strip_html | truncate: 180 }}
+            {% else %}
+              {{ item.excerpt | strip_html | truncate: 180 }}
+            {% endif %}
+          </p>
+
+        </div>
+
+      </div>
+
+    {% endfor %}
+
+  {% else %}
+    <p>No posts so far...</p>
+  {% endif %}
+</div>
