@@ -448,41 +448,5 @@ nav: false
 
 </div>
 
-<div class="hero-info-box">
-
-    <div class="hero-badge">
-        <i class="fas fa-university"></i>
-    </div>
-
-    <h3>
-        UNIVERSIDADE FEDERAL<br>
-        DO PARANÁ
-    </h3>
-
-    <div class="hero-divider"></div>
-
-    <div class="hero-item">
-
-        <i class="fas fa-flask"></i>
-
-        <span>
-            Centro de Excelência em Pesquisa de Biomassa e Carbono
-            <strong>BIOFIX</strong>
-        </span>
-
-    </div>
-
-    <div class="hero-item">
-
-        <i class="fas fa-map-marker-alt"></i>
-
-        <span>
-            Curitiba • Paraná • Brasil
-        </span>
-
-    </div>
-
-</div>
-
 </section>
 
