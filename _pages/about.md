@@ -29,7 +29,7 @@ latest_posts:
   align-items: center;
   min-height: 560px;
   margin: 0;
-  padding: 90px 40px 60px;
+  padding: 40px 40px 60px;
   overflow: hidden;
   background: #ffffff;
 }
