@@ -1002,12 +1002,8 @@ latest_posts:
 
   <div class="sobre-hero-img">
 
-    <img src="{{ '/assets/img/ia.png' | relative_url }}" alt="Serra do Mar - Paraná">
+    <img src="{{ '/assets/img/SDM.jpg' | relative_url }}" alt="Serra do Mar - Paraná">
 
-    <div class="sobre-legenda">
-      <p>
-        <i class="fas fa-camera"></i> Foto: Lucas Pontes
-      </p>
     </div>
 
   </div>
