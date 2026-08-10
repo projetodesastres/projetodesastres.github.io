@@ -1004,8 +1004,6 @@ latest_posts:
 
     <img src="{{ '/assets/img/SDM.jpg' | relative_url }}" alt="Serra do Mar - Paraná">
 
-    </div>
-
   </div>
 
 </div>
