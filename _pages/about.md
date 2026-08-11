@@ -1002,7 +1002,7 @@ latest_posts:
 
   <div class="sobre-hero-img">
 
-    <img src="{{ '/assets/img/SDM.jpg' | relative_url }}" alt="Serra do Mar - Paraná">
+    <img src="{{ '/assets/img/SMD.jpg' | relative_url }}" alt="Serra do Mar - Paraná">
 
   </div>
 
