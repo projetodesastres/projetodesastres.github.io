@@ -7,9 +7,11 @@ importance: 3
 category: work
 ---
 
-A região do Litoral do Paraná é composta pelo conjunto de sete municípios, sendo eles: Matinhos, Pontal do Paraná, Paranaguá, Morretes, Antonina, Guaratuba e Guaraqueçaba. Possui uma população de 301.405 habitantes e um Produto Interno Bruto de R$ 71,36 bilhões.
+## CARACTERIZAÇÃO DA REGIÃO DO LITORAL DO PARANÁ
 
-Os gráficos abaixo apresentam indicadores socioeconômicos dos municípios do Litoral do Paraná, incluindo população, densidade demográfica, PIB per capita, IDHM e áreas territoriais/urbanizadas.
+### 3.1 CARACTERIZAÇÃO SOCIOECONÔMICA
+
+A região do litoral do Paraná é composta por sete municípios, Antonina, Guaraqueçaba, Guaratuba, Matinhos, Morretes, Paranaguá e Pontal do Paraná. De acordo com o Censo Demográfico, a região tem 301.405 habitantes (IBGE, 2022a), e seu Produto Interno Bruto (PIB) agregado é de aproximadamente R$ 20,15 bilhões, considerando a soma dos PIBs municipais de 2023 (IBGE, 2025b). A Tabela 3 apresenta indicadores socioeconômicos dos municípios, incluindo a população e a densidade demográfica de 2022 (IBGE, 2022a), o PIB per capita de 2023 (IBGE, 2025b), a área territorial de 2025 (IBGE, 2025a), a área urbanizada de 2022 (IBGE, 2026) e o Índice de Desenvolvimento Humano Municipal (IDHM) referente a 2010 (IPARDES, 2019).
 
 <style>
 .painel-indicadores{
@@ -257,7 +259,7 @@ Os gráficos abaixo apresentam indicadores socioeconômicos dos municípios do L
         <option value="pib">PIB per capita (R$) - 2023</option>
         <option value="idhm">IDHM - 2010</option>
         <option value="area">Área territorial (km²) - 2025</option>
-        <option value="urbanizada">Área urbanizada (km²) - 2019</option>
+        <option value="urbanizada">Área urbanizada (km²) - 2022</option>
       </select>
     </div>
 
@@ -307,34 +309,44 @@ Os gráficos abaixo apresentam indicadores socioeconômicos dos municípios do L
   </div>
 
   <div class="painel-card painel-tabela">
-    <div class="painel-card-titulo">Tabela de indicadores</div>
+    <div class="painel-card-titulo" id="tabelaIndicadoresTitulo">Tabela 3. Indicadores socioeconômicos dos municípios do litoral do Paraná</div>
 
-    <table>
+    <table aria-labelledby="tabelaIndicadoresTitulo">
       <thead>
         <tr>
           <th>Município</th>
-          <th>Área territorial (km²) - 2025</th>
-          <th>Área urbanizada</th>
-          <th>População</th>
-          <th>Densidade</th>
-          <th>PIB per capita - 2023</th>
-          <th>IDHM</th>
+          <th>Área territorial (km²) – 2025</th>
+          <th>Área urbanizada (km²) – 2022</th>
+          <th>População (hab.) – 2022</th>
+          <th>Densidade demográfica (hab./km²) – 2022</th>
+          <th>PIB per capita (R$) – 2023</th>
+          <th>IDHM – 2010</th>
         </tr>
       </thead>
 
       <tbody>
-        <tr><td>Antonina</td><td>890,065</td><td>7,92</td><td>18.091</td><td>20,29</td><td>R$ 55.368,68</td><td>0,687</td></tr>
-        <tr><td>Guaraqueçaba</td><td>2.011,256</td><td>3,21</td><td>7.430</td><td>3,69</td><td>R$ 19.660,96</td><td>0,587</td></tr>
-        <tr><td>Guaratuba</td><td>1.320,951</td><td>21,54</td><td>42.062</td><td>31,70</td><td>R$ 29.027,37</td><td>0,717</td></tr>
-        <tr><td>Matinhos</td><td>117,479</td><td>20,26</td><td>39.259</td><td>332,99</td><td>R$ 29.246,91</td><td>0,743</td></tr>
-        <tr><td>Morretes</td><td>686,489</td><td>11,43</td><td>18.309</td><td>26,74</td><td>R$ 29.204,87</td><td>0,686</td></tr>
-        <tr><td>Paranaguá</td><td>821,427</td><td>39,00</td><td>145.829</td><td>177,23</td><td>R$ 104.860,51</td><td>0,750</td></tr>
-        <tr><td>Pontal do Paraná</td><td>202,242</td><td>22,46</td><td>30.425</td><td>151,81</td><td>R$ 26.613,26</td><td>0,738</td></tr>
+        <tr><td>Antonina</td><td>890,065</td><td>8,78</td><td>18.091</td><td>20,29</td><td>R$ 55.368,68</td><td>0,687</td></tr>
+        <tr><td>Guaraqueçaba</td><td>2.011,256</td><td>3,77</td><td>7.430</td><td>3,69</td><td>R$ 19.660,96</td><td>0,587</td></tr>
+        <tr><td>Guaratuba</td><td>1.320,951</td><td>22,22</td><td>42.062</td><td>31,70</td><td>R$ 29.027,37</td><td>0,717</td></tr>
+        <tr><td>Matinhos</td><td>117,479</td><td>20,28</td><td>39.259</td><td>332,99</td><td>R$ 29.246,91</td><td>0,743</td></tr>
+        <tr><td>Morretes</td><td>684,489</td><td>12,18</td><td>18.309</td><td>26,74</td><td>R$ 29.204,87</td><td>0,686</td></tr>
+        <tr><td>Paranaguá</td><td>821,427</td><td>40,11</td><td>145.829</td><td>177,23</td><td>R$ 104.860,51</td><td>0,750</td></tr>
+        <tr><td>Pontal do Paraná</td><td>202,242</td><td>22,78</td><td>30.425</td><td>151,81</td><td>R$ 26.613,26</td><td>0,738</td></tr>
       </tbody>
     </table>
   </div>
 
 </div>
+
+**Fonte.** Elaborado pelos autores a partir de dados do IBGE (2022a, 2025a, 2025b, 2026) e IPARDES (2019).
+
+**Nota.** Os anos indicados nos títulos das colunas correspondem ao ano de referência dos dados, e não necessariamente ao ano de publicação das fontes. A densidade demográfica é a divulgada pelo IBGE, calculada com a área territorial de 2022.
+
+O estado do Paraná conta com infraestrutura portuária que possibilita sua conexão com o mercado externo por meio dos portos de Paranaguá e Antonina, localizados na Baía de Paranaguá. A essa estrutura integra-se o sistema ferroviário, que desempenha importante papel no transporte de cargas destinadas aos portos. A Rumo Malha Sul S.A. administra a malha ferroviária que conecta o norte do Paraná ao litoral, passando pelos municípios de Cianorte, Maringá, Apucarana, Londrina, Cornélio Procópio, Santo Antônio da Platina, Telêmaco Borba, Ponta Grossa, Guarapuava, Irati e Curitiba, com destino a Antonina e Paranaguá. Já o trecho entre Guarapuava e Cascavel é administrado pela Ferroeste, contribuindo para o escoamento de cargas da região Oeste do Paraná com destino ao porto de Paranaguá (PARANÁ, 2024).
+
+Os portos do Paraná têm grande importância para a movimentação de cargas e para o comércio exterior do estado. Em 2024, foram movimentadas 66,77 milhões de toneladas, das quais cerca de 40,02 milhões corresponderam às exportações e 26,75 milhões às importações. Entre as principais cargas exportadas destacaram-se a soja, o açúcar a granel e os contêineres, e, entre as importadas, os fertilizantes, os contêineres e os derivados de petróleo (PARANÁ, 2025, p. 38). Esse fluxo intenso de cargas evidencia a importância da infraestrutura de acesso ao complexo portuário, que inclui as rodovias BR-277, PR-401, PR-411, PR-410 e PR-412 e a malha ferroviária (BRASIL, 2025).
+
+O turismo também é uma atividade relevante no litoral do Paraná. Em 2022, a região contava com 213 atrativos turísticos cadastrados, com destaque para os segmentos cultural e ecoturístico, além de uma parcela expressiva de atrativos ligados ao turismo de sol e praia, náutico e de aventura (PARANÁ, 2023). Além da função logística, a malha ferroviária também tem uso turístico. O trecho entre Curitiba e Morretes, com 68 km em operação sob responsabilidade da Serra Verde Express Ltda. (PARANÁ, 2024), recebe passeios ferroviários que operam diariamente na alta temporada e constituem uma das principais atrações turísticas da região (PARANÁ, 2023).
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
@@ -377,13 +389,13 @@ const indicadores = {
   area: {
     nomeCurto: "Área",
     label: "Área territorial (km²) - 2025",
-    dados: [890.065, 2011.256, 1320.951, 117.479, 686.489, 821.427, 202.242]
+    dados: [890.065, 2011.256, 1320.951, 117.479, 684.489, 821.427, 202.242]
   },
 
   urbanizada: {
     nomeCurto: "Área urbanizada",
-    label: "Área urbanizada (km²) - 2019",
-    dados: [7.92, 3.21, 21.54, 20.26, 11.43, 39.00, 22.46]
+    label: "Área urbanizada (km²) - 2022",
+    dados: [8.78, 3.77, 22.22, 20.28, 12.18, 40.11, 22.78]
   }
 };
 
@@ -395,14 +407,14 @@ function formatarValor(valor, chave) {
     });
   }
 
-  if (chave === "idhm") {
+  if (chave === "idhm" || chave === "area") {
     return valor.toLocaleString("pt-BR", {
       minimumFractionDigits: 3,
       maximumFractionDigits: 3
     });
   }
 
-  if (chave === "densidade" || chave === "area" || chave === "urbanizada") {
+  if (chave === "densidade" || chave === "urbanizada") {
     return valor.toLocaleString("pt-BR", {
       minimumFractionDigits: 2,
       maximumFractionDigits: 2
