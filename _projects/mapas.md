@@ -442,7 +442,7 @@ Esta seção reúne os mapas temáticos utilizados no projeto, incluindo localiz
     <h3>Geologia</h3>
 
     <div class="mapa-img-wrap">
-      <img src="{{ '/assets/img/mapas_caracterizacao/MAPA1.1.png' | relative_url }}" alt="Mapa de geologia">
+      <img src="{{ '/assets/img/mapas_caracterizacao/MAPA1.1.png' | relative_url }}" alt="Mapa de geologia" style="aspect-ratio: 2296 / 2176; object-fit: contain; object-position: top; background: white;">
       <button class="mapa-btn-expandir" onclick="abrirMapa('{{ '/assets/img/map7_geologia.jpg' | relative_url }}')" aria-label="Expandir mapa de geologia">
         <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" d="M15 3h6m0 0v6m0-6L14 10M9 21H3m0 0v-6m0 6l7-7"/>
