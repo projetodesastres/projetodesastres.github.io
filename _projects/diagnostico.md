@@ -524,8 +524,8 @@ category: work
 
   <section class="desastre-box" id="aguas-de-marco">
     <h2>Evento “Águas de Março” de 2011</h2>
-    <p>Em março de 2011, chuvas intensas em curto intervalo de tempo provocaram danos ambientais, sociais e econômicos no litoral do Paraná. O Plano da Bacia Hidrográfica Litorânea atribui ao evento mais de R$ 200 milhões em prejuízos. Para o conjunto do litoral em 2011, o S2iD registra R$ 322 milhões em danos materiais e cerca de 13,1 mil desalojados e desabrigados (Brasil, 2026).</p>
-    <p>Na CEDEC-PR, as enxurradas de março de 2011 tiveram prejuízos declarados de R$ 4,53 bilhões em Antonina, R$ 1,60 bilhão em Morretes e R$ 223 milhões em Paranaguá. Esses registros concentram cerca de 94% do prejuízo geo-hidrológico da série estadual analisada. Os valores do Plano da Bacia, do S2iD e da CEDEC-PR têm recortes e definições próprios.</p>
+    <p>Em março de 2011, chuvas intensas em curto intervalo de tempo provocaram danos ambientais, sociais e econômicos no litoral do Paraná. O Plano da Bacia Hidrográfica Litorânea atribui ao evento mais de 200 milhões de reais em prejuízos. Para o conjunto do litoral em 2011, o S2iD registra 322 milhões de reais em danos materiais e cerca de 13,1 mil desalojados e desabrigados (Brasil, 2026).</p>
+    <p>Na CEDEC-PR, as enxurradas de março de 2011 tiveram prejuízos declarados de 4,53 bilhões de reais em Antonina, 1,60 bilhão de reais em Morretes e 223 milhões de reais em Paranaguá. Esses registros concentram cerca de 94% do prejuízo geo-hidrológico da série estadual analisada. Os valores do Plano da Bacia, do S2iD e da CEDEC-PR têm recortes e definições próprios.</p>
 
     <figure class="desastre-map">
       <img src="{{ '/assets/img/Desastres_Risco.jpg' | relative_url }}" alt="Mapa dos desastres registrados na localidade do Rio Sagrado, em Morretes" loading="lazy">
