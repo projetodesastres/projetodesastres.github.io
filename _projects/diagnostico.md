@@ -421,7 +421,7 @@ category: work
     <figure class="desastre-map" id="figura-25">
       <img class="desastre-grafico" src="{{ '/assets/img/figura25.png' | relative_url }}" width="605" height="282" alt="Gráfico dos desastres geo-hidrológicos por município e tipologia no litoral do Paraná" loading="lazy">
       <figcaption>
-        <strong>Figura 25. Desastres geo-hidrológicos registrados pela CEDEC-PR nos municípios do litoral do Paraná entre 1980 e 2026, por tipologia.</strong>
+        <strong></strong>
         <span></span>
         <span>Nota: “Outros” inclui corridas de massa, erosões de margem fluvial e costeira/marinha, e subsidências e colapsos.</span>
         <span><a href="{{ '/assets/img/figura25.png' | relative_url }}" target="_blank" rel="noopener">Abrir a Figura 25 em tamanho original</a></span>
@@ -472,7 +472,7 @@ category: work
       <figcaption>
         <strong></strong>
         <span></span>
-        <span><a href="{{ '/assets/img/figura26_2.png' | relative_url }}" target="_blank" rel="noopener">Abrir a Figura 26 em tamanho original</a></span>
+        <span><a href="{{ '/assets/img/figura26_2.png' | relative_url }}" target="_blank" rel="noopener">Abrir a imagem em tamanho original</a></span>
       </figcaption>
     </figure>
   </section>
