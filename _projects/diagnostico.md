@@ -233,7 +233,7 @@ category: work
       <span>Em eventos geo-hidrológicos</span>
     </div>
   </div>
-  <p class="desastre-nota">Fonte dos indicadores: CEDEC (2026), registros de 01/01/1980 a 04/11/2026.</p>
+  <p class="desastre-nota"></p>
 
   <nav class="desastre-nav" aria-label="Nesta página">
     <ul>
@@ -252,7 +252,7 @@ category: work
 
     <div class="desastre-table-wrap" role="region" tabindex="0" aria-labelledby="tabela-10">
       <table class="desastre-table">
-        <caption id="tabela-10">Tabela 10. Ocorrências de desastres registradas pela CEDEC-PR nos municípios do litoral do Paraná entre 1980 e 2026, por grupo da COBRADE.</caption>
+        <caption id="tabela-10"></caption>
         <thead>
           <tr>
             <th scope="col">Grupo</th>
@@ -298,7 +298,7 @@ category: work
         </tbody>
       </table>
     </div>
-    <p class="desastre-nota">Fonte: elaborado pelos autores a partir de CEDEC (2026).</p>
+    <p class="desastre-nota"></p>
     <p class="desastre-nota">Nota: registros de 01/01/1980 a 04/11/2026. Os óbitos do grupo biológico referem-se a doenças infecciosas virais. Os valores de afetados e de prejuízo são os declarados nos registros.</p>
 
     <p>Entre as décadas de 1980 e 2010, os registros de desastres naturais passaram de 7 para 206. Os de desastres geo-hidrológicos passaram de 5 para 107. A melhora nos sistemas de notificação ajuda a explicar esse crescimento. Subnotificação, lacunas de preenchimento e mudanças nos critérios de registro, sobretudo antes da consolidação dos sistemas digitais, limitam a comparação direta entre décadas (Batista et al., 2021).</p>
@@ -306,8 +306,7 @@ category: work
     <figure class="desastre-map" id="figura-24">
       <img class="desastre-grafico" src="{{ '/assets/img/figura24.png' | relative_url }}" width="605" height="282" alt="Gráfico por década das ocorrências de desastres naturais e geo-hidrológicos no litoral do Paraná" loading="lazy">
       <figcaption>
-        <strong>Figura 24. Ocorrências de desastres naturais e geo-hidrológicos registradas pela CEDEC-PR nos municípios do litoral do Paraná, por década.</strong>
-        <span>Fonte: elaborado pelos autores a partir de CEDEC (2026).</span>
+        <strong></strong>
         <span>Nota: * período de 2020 a novembro de 2026.</span>
         <span><a href="{{ '/assets/img/figura24.png' | relative_url }}" target="_blank" rel="noopener">Abrir a Figura 24 em tamanho original</a></span>
       </figcaption>
@@ -318,7 +317,7 @@ category: work
 
     <div class="desastre-table-wrap" role="region" tabindex="0" aria-labelledby="tabela-11">
       <table class="desastre-table">
-        <caption id="tabela-11">Tabela 11. Comparação entre os registros da CEDEC-PR e do S2iD para os desastres hidrológicos, meteorológicos e geológicos nos municípios do litoral do Paraná, entre 1991 e 2025.</caption>
+        <caption id="tabela-11"></caption>
         <thead>
           <tr>
             <th scope="col">Indicador</th>
@@ -342,7 +341,7 @@ category: work
         </tbody>
       </table>
     </div>
-    <p class="desastre-nota">Fonte: elaborado pelos autores a partir de CEDEC (2026) e BRASIL (2026).</p>
+    <p class="desastre-nota"></p>
     <p class="desastre-nota">Nota: – = informação não disponível na base. As bases adotam conceitos diferentes de pessoas afetadas e de prejuízo, de modo que esses valores não são diretamente comparáveis.</p>
 
     <p>A análise a seguir utiliza principalmente a CEDEC-PR pela maior cobertura temporal e pelo maior número de ocorrências registradas nos municípios. Os conceitos de pessoas afetadas, danos materiais e prejuízos variam entre as bases.</p>
@@ -354,7 +353,7 @@ category: work
 
     <div class="desastre-table-wrap" role="region" tabindex="0" aria-labelledby="tabela-12">
       <table class="desastre-table grande">
-        <caption id="tabela-12">Tabela 12. Desastres geo-hidrológicos registrados pela CEDEC-PR nos municípios do litoral do Paraná entre 1980 e 2026, por tipologia.</caption>
+        <caption id="tabela-12"></caption>
         <thead>
           <tr>
             <th scope="col">Tipologia</th>
@@ -415,7 +414,7 @@ category: work
         </tbody>
       </table>
     </div>
-    <p class="desastre-nota">Fonte: elaborado pelos autores a partir de CEDEC (2026).</p>
+    <p class="desastre-nota"></p>
 
     <p>Paranaguá (41 ocorrências), Morretes (39) e Guaratuba (38) concentram o maior número de registros geo-hidrológicos. Os alagamentos predominam em Paranaguá, Guaratuba, Matinhos e Pontal do Paraná. Em Morretes e Guaraqueçaba, predominam as enxurradas. Os deslizamentos se destacam em Morretes e Antonina.</p>
 
@@ -423,7 +422,7 @@ category: work
       <img class="desastre-grafico" src="{{ '/assets/img/figura25.png' | relative_url }}" width="605" height="282" alt="Gráfico dos desastres geo-hidrológicos por município e tipologia no litoral do Paraná" loading="lazy">
       <figcaption>
         <strong>Figura 25. Desastres geo-hidrológicos registrados pela CEDEC-PR nos municípios do litoral do Paraná entre 1980 e 2026, por tipologia.</strong>
-        <span>Fonte: elaborado pelos autores a partir de CEDEC (2026).</span>
+        <span></span>
         <span>Nota: “Outros” inclui corridas de massa, erosões de margem fluvial e costeira/marinha, e subsidências e colapsos.</span>
         <span><a href="{{ '/assets/img/figura25.png' | relative_url }}" target="_blank" rel="noopener">Abrir a Figura 25 em tamanho original</a></span>
       </figcaption>
@@ -461,18 +460,18 @@ category: work
         </tbody>
       </table>
     </div>
-    <p class="desastre-nota">Fonte: CEDEC (2022).</p>
+    <p class="desastre-nota"></p>
 
     <h3>Áreas de atenção na bacia do Rio Sagrado</h3>
     <p>No cadastro de 2022, a área de deslizamento denominada “Rio Sagrado SISMAAR”, em Morretes, tinha 600 residências e cerca de 2.400 pessoas. O cadastro também registrava duas áreas na mesma bacia, uma associada ao fluxo de detritos do Rio Sagrado – Candonga (50 residências e cerca de 200 pessoas) e outra à deposição de detritos (100 residências e cerca de 400 pessoas).</p>
     <p>No plano de contingência de Morretes de 2025, a área denominada “Rio Sagrado SISMAAR” deixou de constar. O plano mantém as áreas de fluxo de detritos e deposição, que somam 150 residências e cerca de 600 pessoas (Morretes, 2025).</p>
-    <p>As áreas SISMAAR 08 e 10 da Figura 26 correspondem às delimitações da MINEROPAR disponibilizadas no Portal GeoPR. Os quantitativos de população do cadastro da CEDEC-PR se referem aos perímetros daquele cadastro.</p>
+    <p>As áreas SISMAAR 08 e 10 correspondem às delimitações da MINEROPAR disponibilizadas no Portal GeoPR. Os quantitativos de população do cadastro da CEDEC-PR se referem aos perímetros daquele cadastro.</p>
 
     <figure class="desastre-map" id="figura-26">
       <img src="{{ '/assets/img/figura26_2.png' | relative_url }}" width="7299" height="5598" alt="Mapa das áreas SISMAAR 08 e 10, da suscetibilidade a fluxo de detritos e das residências no entorno de Morretes" loading="lazy">
       <figcaption>
-        <strong>Figura 26. Áreas do Sistema de Monitoramento, Alerta e Alarme (SISMAAR), áreas com alta suscetibilidade a fluxo de detritos e residências no entorno de Morretes (PR), com destaque para a bacia do Rio Sagrado.</strong>
-        <span>Fonte: elaborado pelos autores a partir de dados do SISMAAR disponibilizados no Portal GeoPR (IAT, 2025), de MINEROPAR (2014c) e do IBGE (2017a, 2022b).</span>
+        <strong></strong>
+        <span></span>
         <span><a href="{{ '/assets/img/figura26_2.png' | relative_url }}" target="_blank" rel="noopener">Abrir a Figura 26 em tamanho original</a></span>
       </figcaption>
     </figure>
