@@ -170,8 +170,7 @@ details.precip-details summary{
   </div>
 
   <p class="precip-note">
-    PTAM: Precipitação total anual média. Fonte: ÁGUAS PARANÁ; COBRAPE (2018).
-  </p>
+    </p>
 
 </div>
 
@@ -190,14 +189,14 @@ details.precip-details summary{
 
 <div class="precip-box">
 
-  <h3>Estações Pluviométricas da ANA</h3>
+  <h3>Estações Pluviométricas da ANA - PTAM (mm)</h3>
 
   <table class="precip-table">
     <thead>
       <tr>
         <th>Código</th>
         <th>Nome</th>
-        <th>PTAM (mm)</th>
+        <th></th>
       </tr>
     </thead>
 
