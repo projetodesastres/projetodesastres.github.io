@@ -429,7 +429,7 @@ nav: false
 
 <img
     class="hero-background"
-    src="{{ '/assets/img/fundo_mapas.png' | relative_url }}"
+    src="{{ '/assets/img/capa2.png' | relative_url }}"
     alt="Mapas do projeto">
 
 <div class="hero-effects">
