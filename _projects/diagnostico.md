@@ -301,19 +301,19 @@ category: work
     <p class="desastre-nota"></p>
     <p class="desastre-nota">Nota: registros de 01/01/1980 a 04/11/2026. Os óbitos do grupo biológico referem-se a doenças infecciosas virais. Os valores de afetados e de prejuízo são os declarados nos registros.</p>
 
-    <p>Entre as décadas de 1980 e 2010, os registros de desastres naturais passaram de 7 para 206. Os de desastres geo-hidrológicos passaram de 5 para 107. A melhora nos sistemas de notificação ajuda a explicar esse crescimento. Subnotificação, lacunas de preenchimento e mudanças nos critérios de registro, sobretudo antes da consolidação dos sistemas digitais, limitam a comparação direta entre décadas (Batista et al., 2021).</p>
+    <p>Entre as décadas de 1980 e 2010, os registros de desastres naturais passaram de 7 para 206. Os de desastres geo-hidrológicos passaram de 5 para 107. A melhora nos sistemas de notificação ajuda a explicar esse crescimento. Subnotificação, lacunas de preenchimento e mudanças nos critérios de registro, sobretudo antes da consolidação dos sistemas digitais, limitam a comparação direta entre décadas.</p>
 
     <figure class="desastre-map" id="figura-24">
       <img class="desastre-grafico" src="{{ '/assets/img/figura24.png' | relative_url }}" width="605" height="282" alt="Gráfico por década das ocorrências de desastres naturais e geo-hidrológicos no litoral do Paraná" loading="lazy">
       <figcaption>
         <strong></strong>
         <span>Nota: * período de 2020 a novembro de 2026.</span>
-        <span><a href="{{ '/assets/img/figura24.png' | relative_url }}" target="_blank" rel="noopener">Abrir a Figura 24 em tamanho original</a></span>
+        <span><a href="{{ '/assets/img/figura24.png' | relative_url }}" target="_blank" rel="noopener">Abrir em tamanho original</a></span>
       </figcaption>
     </figure>
 
     <h3>Comparação entre as bases estadual e federal</h3>
-    <p>Entre 1991 e 2025, a CEDEC-PR registrou 372 ocorrências hidrológicas, meteorológicas e geológicas no litoral. No mesmo período, o Atlas Digital de Desastres no Brasil, que consolida registros do S2iD, apresentou 69 protocolos: 25 de vendavais e ciclones, 20 de enxurradas, sete de alagamentos, sete de granizo, seis de chuvas intensas, dois de inundações e dois de movimentos de massa. O Atlas registrou ainda 12 óbitos, 32.990 desalojados e desabrigados, 371 feridos e enfermos e 33.400 pessoas diretamente afetadas. Guaratuba e Morretes registraram, respectivamente, seis e três óbitos e cerca de 13 mil e 12,6 mil desalojados e desabrigados (Brasil, 2026).</p>
+    <p>Entre 1991 e 2025, a CEDEC-PR registrou 372 ocorrências hidrológicas, meteorológicas e geológicas no litoral. No mesmo período, o Atlas Digital de Desastres no Brasil, que consolida registros do S2iD, apresentou 69 protocolos: 25 de vendavais e ciclones, 20 de enxurradas, sete de alagamentos, sete de granizo, seis de chuvas intensas, dois de inundações e dois de movimentos de massa. O Atlas registrou ainda 12 óbitos, 32.990 desalojados e desabrigados, 371 feridos e enfermos e 33.400 pessoas diretamente afetadas. Guaratuba e Morretes registraram, respectivamente, seis e três óbitos e cerca de 13 mil e 12,6 mil desalojados e desabrigados.</p>
 
     <div class="desastre-table-wrap" role="region" tabindex="0" aria-labelledby="tabela-11">
       <table class="desastre-table">
@@ -424,7 +424,7 @@ category: work
         <strong></strong>
         <span></span>
         <span>Nota: “Outros” inclui corridas de massa, erosões de margem fluvial e costeira/marinha, e subsidências e colapsos.</span>
-        <span><a href="{{ '/assets/img/figura25.png' | relative_url }}" target="_blank" rel="noopener">Abrir a Figura 25 em tamanho original</a></span>
+        <span><a href="{{ '/assets/img/figura25.png' | relative_url }}" target="_blank" rel="noopener">Abrir em tamanho original</a></span>
       </figcaption>
     </figure>
   </section>
@@ -464,7 +464,7 @@ category: work
 
     <h3>Áreas de atenção na bacia do Rio Sagrado</h3>
     <p>No cadastro de 2022, a área de deslizamento denominada “Rio Sagrado SISMAAR”, em Morretes, tinha 600 residências e cerca de 2.400 pessoas. O cadastro também registrava duas áreas na mesma bacia, uma associada ao fluxo de detritos do Rio Sagrado – Candonga (50 residências e cerca de 200 pessoas) e outra à deposição de detritos (100 residências e cerca de 400 pessoas).</p>
-    <p>No plano de contingência de Morretes de 2025, a área denominada “Rio Sagrado SISMAAR” deixou de constar. O plano mantém as áreas de fluxo de detritos e deposição, que somam 150 residências e cerca de 600 pessoas (Morretes, 2025).</p>
+    <p>No plano de contingência de Morretes de 2025, a área denominada “Rio Sagrado SISMAAR” deixou de constar. O plano mantém as áreas de fluxo de detritos e deposição, que somam 150 residências e cerca de 600 pessoas.</p>
     <p>As áreas SISMAAR 08 e 10 correspondem às delimitações da MINEROPAR disponibilizadas no Portal GeoPR. Os quantitativos de população do cadastro da CEDEC-PR se referem aos perímetros daquele cadastro.</p>
 
     <figure class="desastre-map" id="figura-26">
@@ -524,7 +524,7 @@ category: work
 
   <section class="desastre-box" id="aguas-de-marco">
     <h2>Evento “Águas de Março” de 2011</h2>
-    <p>Em março de 2011, chuvas intensas em curto intervalo de tempo provocaram danos ambientais, sociais e econômicos no litoral do Paraná. O Plano da Bacia Hidrográfica Litorânea atribui ao evento mais de 200 milhões de reais em prejuízos. Para o conjunto do litoral em 2011, o S2iD registra 322 milhões de reais em danos materiais e cerca de 13,1 mil desalojados e desabrigados (Brasil, 2026).</p>
+    <p>Em março de 2011, chuvas intensas em curto intervalo de tempo provocaram danos ambientais, sociais e econômicos no litoral do Paraná. O Plano da Bacia Hidrográfica Litorânea atribui ao evento mais de 200 milhões de reais em prejuízos. Para o conjunto do litoral em 2011, o S2iD registra 322 milhões de reais em danos materiais e cerca de 13,1 mil desalojados e desabrigados.</p>
     <p>Na CEDEC-PR, as enxurradas de março de 2011 tiveram prejuízos declarados de 4,53 bilhões de reais em Antonina, 1,60 bilhão de reais em Morretes e 223 milhões de reais em Paranaguá. Esses registros concentram cerca de 94% do prejuízo geo-hidrológico da série estadual analisada. Os valores do Plano da Bacia, do S2iD e da CEDEC-PR têm recortes e definições próprios.</p>
 
     <figure class="desastre-map">
